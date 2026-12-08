@@ -1,0 +1,20 @@
+{
+  "name": "aiocouch",
+  "package": "aiocouch",
+  "version": "1.0.0",
+  "title": "مكتبة aiocouch — مكتبة aiocouch للغة APL للغة APL",
+  "description": "مكتبة aiocouch للغة APL. كلمات عربية للغة APL تلف حزمة aiocouch.",
+  "entry": "aiocouch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiocouch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiocouch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiocouch"
+}
